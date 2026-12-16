@@ -7,7 +7,7 @@ Custom Map
 -   **Grade:** A
 -   **Language(s):** C++
 -   **Source Code Repository:** [CSCI-315-2026-Spring-Solutions-](https://github.com/LIRiley-prog/CSCI-315-2026-Spring-Solutions-)  
-    (Please [email me](mailto:Liriley@csustudent.net?subject=GitHub%20Access) to request access.)
+    (Please [email me](mailto:Liriley03@outlook.com?subject=GitHub%20Access) to request access.)
 
 ## Project Description
 
