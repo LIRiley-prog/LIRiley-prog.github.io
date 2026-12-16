@@ -7,7 +7,7 @@ Connect Four
 -   **Grade:** B
 -   **Language(s):** Java (Swing GUI)
 -   **Source Code Repository:** [Connect_Four](https://github.com/LIRiley-prog/Connect_Four)  
-    (Please [email me](mailto:Liriley@csustudent.net?subject=GitHub%20Access) to request access.)
+    (Please [email me](mailto:Liriley03@outlook.com?subject=GitHub%20Access) to request access.)
 
 ## Project Description
 
