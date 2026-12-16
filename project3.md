@@ -7,7 +7,7 @@ PDF Citation Parser
 -   **Grade:** A
 -   **Language(s):** Python (Backend), JavaScript/React (Frontend), Flask
 -   **Source Code Repository:** [csci495-Fall25-greenTeam-citationParser](https://github.com/LIRiley-prog/csci495-Fall25-greenTeam-citationParser)  
-    (Please [email me](mailto:Liriley@csustudent.net?subject=GitHub%20Access) to request access.)
+    (Please [email me](mailto:Liriley03@outlook.com?subject=GitHub%20Access) to request access.)
 
 ## Project Description
 
