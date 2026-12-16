@@ -4,11 +4,12 @@ Gizmo – AI-Powered Meccanoid Robot Assistant
 ==============================================
 
 -   **Class:** CSCI 498/499 – Senior Project Design & Implementation/Defense
--   **Grade:** In Progress
 -   **Language(s):** Python
 -   **Source Code Repository:** [ai_robot](https://github.com/LIRiley-prog/ai_robot)  
-    (Please [email me](mailto:Liriley@csustudent.net?subject=GitHub%20Access) to request access.)
+    (Please [email me](mailto:Liriley03@outlook.com?subject=GitHub%20Access) to request access.)
 -   **Project Documentation:** [CSU-Senior-Project](https://github.com/LIRiley-prog/CSU-Senior-Project)
+
+I used Antigravity as an AI coding tool during development. GPT‑4o mini powers Gizmo’s conversational features at runtime.
 
 ---
 
@@ -215,7 +216,7 @@ Gizmo runs as a systemd user service (`gizmo.service`) for automatic startup on 
 ### Source Code
 
 The full source code is available at: [ai_robot](https://github.com/LIRiley-prog/ai_robot)  
-(Please [email me](mailto:Liriley@csustudent.net?subject=GitHub%20Access) to request access.)
+(Please [email me](mailto:Liriley03@outlook.com?subject=GitHub%20Access) to request access.)
 
 ---
 
