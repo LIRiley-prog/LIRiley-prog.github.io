@@ -2,19 +2,27 @@
 layout: default
 ---
 
-## Portfolio
+## SaaS implementations and technical projects
 
-### Programming Projects
+I’m a Consultant on the Implementations team at Limble Solutions. I configure maintenance workflows, validate bulk data migrations, and troubleshoot issues before multi-site rollouts.
 
-\*For access to my private project repositories, please [email me](mailto:Liriley@csustudent.net?subject=GitHub%20Access) with the subject line, GitHub Access.
+- **Workflow configuration:** Work orders, preventive maintenance schedules, asset templates, and technician workflows.
+- **Data migration:** Field mapping, test imports, exception handling, and reconciliation against destination exports.
+- **Customer enablement:** Clear documentation and practical walkthroughs for the people who use the system.
+
+[View my résumé](/resume.html) or [connect on LinkedIn](https://www.linkedin.com/in/logan-riley-49462636b/).
+
+### Selected Projects
+
+\*For access to my private project repositories, please [email me](mailto:Liriley03@outlook.com?subject=GitHub%20Access) with the subject line, GitHub Access.
 
 ---
 
-#### [Gizmo – AI-Powered Meccanoid Robot \| CSCI 498/499](project4)
+#### [Gizmo – AI-Powered Meccanoid Robot \| CSCI 498/499](/project4.html)
 
 ![Gizmo Robot](images/gizmo_robot.png)
 
-A capstone senior project that transforms a Meccanoid G15KS toy robot into a fully interactive AI assistant powered by a Raspberry Pi 5, featuring conversational AI (GPT-4o-mini), custom bit-bang servo control, live web search, persistent memory, and expressive gestures.
+A capstone senior project that transforms a Meccanoid G15KS toy robot into a fully interactive AI assistant powered by a Raspberry Pi 5, featuring conversational AI (GPT-4o-mini), custom bit-bang servo control, live web search, persistent memory, and expressive gestures. I used Antigravity as my AI coding tool during development.
 
 ---
 
@@ -30,7 +38,7 @@ A capstone senior project that transforms a Meccanoid G15KS toy robot into a ful
 
 ---
 
-#### [PDF Citation Parser \| CSCI 495](project3)
+#### [PDF Citation Parser \| CSCI 495](/project3.html)
 
 ![screenshot](images/pdf_parser_new.png)
 
